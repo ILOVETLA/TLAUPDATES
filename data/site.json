@@ -353,7 +353,7 @@
           "w": 6,
           "h": 5,
           "x": 0,
-          "y": 68,
+          "y": 64,
           "data": {
             "heading": "Way of The Spin",
             "body": "Come to Gyro with his missing steel ball to begin the quest, where he will teach you how to utilize the spin.",
@@ -366,7 +366,7 @@
           "w": 6,
           "h": 5,
           "x": 6,
-          "y": 68,
+          "y": 64,
           "data": {
             "heading": "True Man's world",
             "body": "Head over to Ringo to start your quest to prove your manliness to him.",
@@ -410,8 +410,8 @@
           "type": "sfx",
           "w": 1,
           "h": 3,
-          "x": 0,
-          "y": 64,
+          "x": 1,
+          "y": 60,
           "data": {
             "text": "ゴゴゴ",
             "size": "large",
@@ -424,8 +424,8 @@
           "type": "sfx",
           "w": 1,
           "h": 3,
-          "x": 11,
-          "y": 64,
+          "x": 10,
+          "y": 60,
           "data": {
             "text": "ゴゴゴ",
             "size": "large",
@@ -638,7 +638,7 @@
           "w": 12,
           "h": 1,
           "x": 0,
-          "y": 73,
+          "y": 70,
           "data": {
             "text": "NEW EMOTES",
             "tag": "",
