@@ -349,32 +349,6 @@
           }
         },
         {
-          "id": "eapxloq",
-          "type": "text",
-          "w": 6,
-          "h": 5,
-          "x": 0,
-          "y": 52,
-          "data": {
-            "heading": "Way of The Spin",
-            "body": "Come to Gyro with his missing steel ball to begin the quest, where he will teach you how to utilize the spin.",
-            "tone": "violet"
-          }
-        },
-        {
-          "id": "wa5brhq",
-          "type": "text",
-          "w": 6,
-          "h": 5,
-          "x": 6,
-          "y": 52,
-          "data": {
-            "heading": "True Man's world",
-            "body": "Head over to Ringo to start your quest to prove your manliness to him.",
-            "tone": "gold"
-          }
-        },
-        {
           "id": "v5evver",
           "type": "image",
           "w": 4,
