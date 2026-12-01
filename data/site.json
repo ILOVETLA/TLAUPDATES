@@ -613,7 +613,7 @@
           "w": 12,
           "h": 1,
           "x": 0,
-          "y": 58,
+          "y": 60,
           "data": {
             "text": "NEW EMOTES",
             "tag": "",
@@ -628,7 +628,7 @@
           "w": 3,
           "h": 5,
           "x": 0,
-          "y": 59,
+          "y": 61,
           "data": {
             "url": "https://raw.githubusercontent.com/ilovetla/TLAUPDATES/site-data/assets/mws9pall-Enregistrement_de_l_cran_2026-11-22_150619.mp4",
             "caption": "kwik flip",
@@ -656,7 +656,7 @@
           "w": 3,
           "h": 5,
           "x": 6,
-          "y": 59,
+          "y": 61,
           "data": {
             "url": "https://raw.githubusercontent.com/ilovetla/TLAUPDATES/site-data/assets/mwsa4gow-Enregistrement_de_l_cran_2026-11-22_151811.mp4",
             "caption": "doh",
@@ -670,7 +670,7 @@
           "w": 3,
           "h": 5,
           "x": 9,
-          "y": 60,
+          "y": 61,
           "data": {
             "url": "https://raw.githubusercontent.com/ilovetla/TLAUPDATES/site-data/assets/mws9zyxw-Enregistrement_de_l_cran_2026-11-22_151442.mp4",
             "caption": "Spinnin'",
@@ -698,7 +698,7 @@
           "w": 3,
           "h": 5,
           "x": 0,
-          "y": 65,
+          "y": 66,
           "data": {
             "url": "https://raw.githubusercontent.com/ilovetla/TLAUPDATES/site-data/assets/mwsa1oms-Enregistrement_de_l_cran_2026-11-22_151600.mp4",
             "caption": "tweenslop",
@@ -712,7 +712,7 @@
           "w": 3,
           "h": 5,
           "x": 8,
-          "y": 65,
+          "y": 66,
           "data": {
             "url": "https://raw.githubusercontent.com/ilovetla/TLAUPDATES/site-data/assets/mwsa2u7s-Enregistrement_de_l_cran_2026-11-22_151656.mp4",
             "caption": "ppl in japan",
@@ -801,7 +801,20 @@
           "data": {
             "heading": "Ringo's Clock",
             "body": "Use on standless for mandom",
-            "tone": "ink"
+            "tone": "gold"
+          }
+        },
+        {
+          "id": "txu4x1m",
+          "type": "text",
+          "w": 6,
+          "h": 4,
+          "x": 6,
+          "y": 52,
+          "data": {
+            "heading": "Ringo's Clock",
+            "body": "Use on standless for mandom",
+            "tone": "gold"
           }
         }
       ]
