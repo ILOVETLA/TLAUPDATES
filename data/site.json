@@ -800,7 +800,7 @@
           "y": 52,
           "data": {
             "heading": "Ringo's Clock",
-            "body": "Use on standless for mandom",
+            "body": "Use on standless for mandom. 3% Chance",
             "tone": "gold"
           }
         },
@@ -813,7 +813,7 @@
           "y": 52,
           "data": {
             "heading": "Spin Manual",
-            "body": "Use on standless for spin",
+            "body": "Use on standless for spin. 3% Chance",
             "tone": "ink"
           }
         }
