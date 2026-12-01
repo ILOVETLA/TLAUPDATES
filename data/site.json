@@ -454,7 +454,7 @@
           "w": 6,
           "h": 3,
           "x": 6,
-          "y": 91,
+          "y": 73,
           "data": {
             "title": "The Hand",
             "rows": [
@@ -490,7 +490,7 @@
           "w": 6,
           "h": 3,
           "x": 0,
-          "y": 91,
+          "y": 73,
           "data": {
             "title": "The World",
             "rows": [
@@ -540,7 +540,7 @@
           "w": 12,
           "h": 1,
           "x": 0,
-          "y": 97,
+          "y": 80,
           "data": {
             "text": "CODES",
             "tag": "",
@@ -766,7 +766,7 @@
           "w": 6,
           "h": 3,
           "x": 0,
-          "y": 94,
+          "y": 76,
           "data": {
             "title": "Stone Free",
             "rows": [
@@ -788,7 +788,7 @@
           "w": 6,
           "h": 3,
           "x": 6,
-          "y": 94,
+          "y": 76,
           "data": {
             "title": "GOlden Experience Requiem",
             "rows": [
