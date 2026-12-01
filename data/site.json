@@ -795,12 +795,12 @@
           "id": "6h2ibmp",
           "type": "text",
           "w": 6,
-          "h": 3,
+          "h": 4,
           "x": 0,
           "y": 52,
           "data": {
-            "heading": "Heading",
-            "body": "",
+            "heading": "Ringo's Clock",
+            "body": "Use on standless for mandom",
             "tone": "ink"
           }
         }
