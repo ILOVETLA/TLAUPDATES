@@ -790,6 +790,19 @@
             "text": "SBRPart2 - 50K Cash / 15 Roka / 15 Arrows",
             "tone": "ink"
           }
+        },
+        {
+          "id": "6h2ibmp",
+          "type": "text",
+          "w": 6,
+          "h": 3,
+          "x": 0,
+          "y": 85,
+          "data": {
+            "heading": "Heading",
+            "body": "Write something here.\n\n- Point one\n- Point two",
+            "tone": "ink"
+          }
         }
       ]
     }
