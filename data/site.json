@@ -38,7 +38,7 @@
           "w": 12,
           "h": 5,
           "x": 0,
-          "y": 1,
+          "y": 7,
           "data": {
             "tag": "Update v0.4.0 SBR part 2",
             "title": "Welcome",
@@ -59,7 +59,7 @@
           "w": 8,
           "h": 5,
           "x": 2,
-          "y": 6,
+          "y": 12,
           "data": {
             "badge": "MINI UPDATE",
             "version": "VERSION 0.4.0",
@@ -139,7 +139,7 @@
           "w": 5,
           "h": 3,
           "x": 0,
-          "y": 13,
+          "y": 18,
           "data": {
             "name": "Spin",
             "rarity": "Legendary",
@@ -185,7 +185,7 @@
           "w": 5,
           "h": 3,
           "x": 7,
-          "y": 13,
+          "y": 18,
           "data": {
             "name": "Mandom",
             "rarity": "Legendary",
@@ -218,7 +218,7 @@
           "w": 2,
           "h": 5,
           "x": 5,
-          "y": 12,
+          "y": 18,
           "data": {
             "url": "https://raw.githubusercontent.com/ilovetla/TLAUPDATES/site-data/assets/mwrce2bx-Ringo_Roadagain_JoJo_Steel_Ball_Run_Animation_.mp4",
             "caption": "",
@@ -232,7 +232,7 @@
           "w": 12,
           "h": 1,
           "x": 0,
-          "y": 11,
+          "y": 17,
           "data": {
             "text": "NEW ABILITIES",
             "tag": "",
@@ -247,7 +247,7 @@
           "w": 5,
           "h": 1,
           "x": 1,
-          "y": 21,
+          "y": 27,
           "data": {
             "url": "https://raw.githubusercontent.com/ilovetla/TLAUPDATES/site-data/assets/mwr9iz45-Enregistrement_de_l_cran_2026-11-21_221326.mp4",
             "caption": "",
@@ -261,7 +261,7 @@
           "w": 5,
           "h": 1,
           "x": 6,
-          "y": 21,
+          "y": 27,
           "data": {
             "url": "https://raw.githubusercontent.com/ilovetla/TLAUPDATES/site-data/assets/mwrddw5n-Enregistrement_de_l_cran_2026-11-22_000141.mp4",
             "caption": "",
@@ -275,7 +275,7 @@
           "w": 12,
           "h": 4,
           "x": 0,
-          "y": 17,
+          "y": 23,
           "data": {
             "url": "https://raw.githubusercontent.com/ilovetla/TLAUPDATES/site-data/assets/mwr9oyip-Enregistrement_de_l_cran_2026-11-21_221802.mp4",
             "caption": "",
@@ -289,7 +289,7 @@
           "w": 12,
           "h": 1,
           "x": 0,
-          "y": 23,
+          "y": 28,
           "data": {
             "text": "NEW GAMEMODE",
             "tag": "",
@@ -304,7 +304,7 @@
           "w": 1,
           "h": 1,
           "x": 11,
-          "y": 21,
+          "y": 27,
           "data": {
             "text": "ゴゴゴ",
             "size": "large",
@@ -318,7 +318,7 @@
           "w": 1,
           "h": 1,
           "x": 0,
-          "y": 21,
+          "y": 27,
           "data": {
             "text": "ゴゴゴ",
             "size": "large",
@@ -332,7 +332,7 @@
           "w": 9,
           "h": 3,
           "x": 1,
-          "y": 32,
+          "y": 37,
           "data": {
             "heading": "One versus One",
             "body": "Try to reach the leaderboards and win HIGH TIER REWARDS!!! Two lives before you lose the fight.",
@@ -345,7 +345,7 @@
           "w": 12,
           "h": 8,
           "x": 0,
-          "y": 24,
+          "y": 29,
           "data": {
             "url": "https://raw.githubusercontent.com/ilovetla/TLAUPDATES/site-data/assets/mwrcpzap-1121_1_.mp4",
             "caption": "",
