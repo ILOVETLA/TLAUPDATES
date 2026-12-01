@@ -470,13 +470,6 @@
             "rows": [
               {
                 "target": "Impale",
-                "stat": "Armor",
-                "from": "Regular",
-                "to": "I-FRAMES",
-                "kind": "buff"
-              },
-              {
-                "target": "Impale",
                 "stat": "Damage",
                 "from": "30",
                 "to": "50",
