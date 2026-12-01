@@ -379,7 +379,7 @@
           "w": 4,
           "h": 4,
           "x": 2,
-          "y": 60,
+          "y": 48,
           "data": {
             "url": "https://raw.githubusercontent.com/ilovetla/TLAUPDATES/site-data/assets/mwsatxnj-Capture_d_cran_2026-11-22_153801.png",
             "alt": "",
@@ -395,7 +395,7 @@
           "w": 4,
           "h": 4,
           "x": 6,
-          "y": 60,
+          "y": 48,
           "data": {
             "url": "https://raw.githubusercontent.com/ilovetla/TLAUPDATES/site-data/assets/mwsaqcrb-Capture_d_cran_2026-11-22_153506.png",
             "alt": "",
@@ -411,7 +411,7 @@
           "w": 1,
           "h": 3,
           "x": 1,
-          "y": 60,
+          "y": 48,
           "data": {
             "text": "ゴゴゴ",
             "size": "large",
@@ -425,7 +425,7 @@
           "w": 1,
           "h": 3,
           "x": 10,
-          "y": 60,
+          "y": 48,
           "data": {
             "text": "ゴゴゴ",
             "size": "large",
